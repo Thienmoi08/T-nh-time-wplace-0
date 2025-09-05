@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Convert 30x giây</title>
+</head>
+<body style="font-family: Arial; text-align: center; margin-top: 100px;">
+  <h2>Nhập số để tính</h2>
+  <input type="number" id="num" oninput="calc()" placeholder="Nhập số...">
+  <p id="out"></p>
+
+  <script>
+    function calc(){
+      let x = document.getElementById("num").value;
+      let seconds = 30 * x;
+      let h = Math.floor(seconds / 3600);
+      let m = Math.floor((seconds % 3600) / 60);
+      let s = seconds % 60;
+      document.getElementById("out").innerText = h + " giờ " + m + " phút " + s + " giây";
+    }
+  </script>
+</body>
+</html>
